@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TableTalks - Conecta en tu hora de almuerzo</title>
+  <meta name="description" content="TableTalks: encuentros cortos para expatriados en Bruselas durante la hora del almuerzo. Rompe la rutina, combate la soledad y crea relaciones reales."/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Asegura que <img> no se deforme y respete contenedores */
+    img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body class="font-sans text-gray-900 bg-white">
+
+  <!-- =========================
+       HERO (misma estructura, solo cambiamos la imagen)
+       ========================= -->
+  <section class="relative bg-gray-900 text-white overflow-hidden min-h-[220px] md:min-h-[400px]">
+    <!-- Imagen de fondo responsiva con recorte centrado -->
+    <img
+      id="hero-img"
+      src="https://www.freepik.es/fotos-premium/colegas-discuten-nueva-informacion-mesa-cafe-concepto-trabajo-equipo_24181150.htm#fromView=search&page=1&position=7&uuid=a642e44d-27d8-4e21-a5c3-b067c5c6d7df&query=fotos+populares+expats+executives+in+suits+working+eating+"
+      alt="Colegas comiendo y conversando en un café"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-50"
+      onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?auto=format&fit=crop&w=1600&q=80';"
+    />
+    <div class="relative z-10 max-w-5xl mx-auto px-6 py-16 md:py-24 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-6">TableTalks: conecta en tu hora de almuerzo</h1>
+      <p class="text-lg md:text-2xl mb-8">
+        Encuentros cortos para expatriados en Bruselas. Rompe la rutina, combate la soledad y crea relaciones reales.
+      </p>
+      <a href="#form" class="inline-block bg-yellow-400 text-gray-900 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+        Únete ahora
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================
+       BENEFICIOS
+       ========================= -->
+  <section class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">¿Por qué unirte a TableTalks?</h2>
+      <div class="grid md:grid-cols-3 gap-8 md:gap-10">
+
+        <!-- Beneficio 1 -->
+        <div class="bg-gray-50 rounded-xl p-6 shadow hover:shadow-lg transition text-left">
+          <div class="w-full h-[220px] md:h-[400px] overflow-hidden rounded-lg mb-4">
+            <img
+              src="https://www.freepik.es/imagen-ia-premium/gente-negocios-sirve-si-misma-bocadillos_234804653.htm#fromView=search&page=1&position=10&uuid=a642e44d-27d8-4e21-a5c3-b067c5c6d7df&query=fotos+populares+expats+executives+in+suits+working+eating+"
+              alt="Personas de negocios sirviéndose bocadillos"
+              class="w-full h-full object-cover object-center"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1200&q=80';"
+            />
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Networking humano</h3>
+          <p>Conoce a otros expatriados en un ambiente relajado, lejos de los eventos profesionales tradicionales.</p>
+        </div>
+
+        <!-- Beneficio 2 -->
+        <div class="bg-gray-50 rounded-xl p-6 shadow hover:shadow-lg transition text-left">
+          <div class="w-full h-[220px] md:h-[400px] overflow-hidden rounded-lg mb-4">
+            <img
+              src="https://www.freepik.es/fotos-premium/companeros-trabajo-sentados-mesa-cafe-concepto-trabajo-equipo_24181148.htm#fromView=search&page=1&position=20&uuid=a642e44d-27d8-4e21-a5c3-b067c5c6d7df&query=fotos+populares+expats+executives+in+suits+working+eating+"
+              alt="Compañeros de trabajo sentados a una mesa de café"
+              class="w-full h-full object-cover object-center"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80';"
+            />
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Aprovecha tu tiempo</h3>
+          <p>Sesiones de 45–60 minutos en tu pausa: come, conversa y vuelve a tu día con energía.</p>
+        </div>
+
+        <!-- Beneficio 3 -->
+        <div class="bg-gray-50 rounded-xl p-6 shadow hover:shadow-lg transition text-left">
+          <div class="w-full h-[220px] md:h-[400px] overflow-hidden rounded-lg mb-4">
+            <img
+              src="https://www.freepik.es/fotos-premium/reunion-negocios_138066671.htm#fromView=search&page=2&position=44&uuid=a642e44d-27d8-4e21-a5c3-b067c5c6d7df&query=fotos+populares+expats+executives+in+suits+working+eating+"
+              alt="Reunión de negocios durante un almuerzo"
+              class="w-full h-full object-cover object-center"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80';"
+            />
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Amistades reales</h3>
+          <p>Construye relaciones que van más allá del trabajo y encuentra apoyo en tu nueva ciudad.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       GALERÍA
+       ========================= -->
+  <section class="py-16 md:py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">Así se vive TableTalks</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="w-full h-[220px] md:h-[400px] overflow-hidden rounded-lg shadow">
+          <img
+            src="https://www.freepik.es/foto-gratis/hombre-maduro-barbudo-disfrutando-cafe-oficina_10145203.htm#fromView=search&page=2&position=37&uuid=a642e44d-27d8-4e21-a5c3-b067c5c6d7df&query=fotos+populares+expats+executives+in+suits+working+eating+"
+            alt="Hombre disfrutando un café en la oficina"
+            class="w-full h-full object-cover object-center"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=1200&q=80';"
+          />
+        </div>
+        <div class="w-full h-[220px] md:h-[400px] overflow-hidden rounded-lg shadow">
+          <img
+            src="https://www.freepik.es/fotos-premium/vista-angulo-edificio-contra-cielo-azul_122516704.htm#fromView=search&page=1&position=31&uuid=9a53c872-8016-44ed-ad9a-c0924bb9eafd&query=fotos+populares+de+bruselas"
+            alt="Arquitectura clásica en Bruselas, cielo azul"
+            class="w-full h-full object-cover object-center"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1543342386-1a5a2bf0b34a?auto=format&fit=crop&w=1200&q=80';"
+          />
+        </div>
+        <div class="w-full h-[220px] md:h-[400px] overflow-hidden rounded-lg shadow">
+          <img
+            src="https://www.freepik.es/fotos-premium/companeros-trabajo-sentados-mesa-cafe-concepto-trabajo-equipo_24181148.htm#fromView=search&page=1&position=20&uuid=a642e44d-27d8-4e21-a5c3-b067c5c6d7df&query=fotos+populares+expats+executives+in+suits+working+eating+"
+            alt="Compañeros en mesa compartida"
+            class="w-full h-full object-cover object-center"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1529694157871-057f7293c39e?auto=format&fit=crop&w=1200&q=80';"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FORMULARIO
+       ========================= -->
+  <section id="form" class="py-16 md:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-6 text-center">Regístrate al próximo encuentro</h2>
+      <p class="text-center text-gray-600 mb-8">
+        Déjanos tus datos y te enviaremos la información del próximo TableTalks cerca de ti.
+      </p>
+
+      <!-- Sustituye AQUI_VA_TU_ENDPOINT con la URL real de tu backend/servicio de formularios -->
+      <form action="AQUI_VA_TU_ENDPOINT" method="POST" class="bg-gray-50 p-8 rounded-xl shadow space-y-6">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="block text-left font-semibold mb-2">Nombre completo</label>
+            <input type="text" id="name" name="name" required
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400"/>
+          </div>
+          <div>
+            <label for="email" class="block text-left font-semibold mb-2">Email</label>
+            <input type="email" id="email" name="email" required
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400"/>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <label for="language" class="block text-left font-semibold mb-2">Idioma preferente</label>
+            <select id="language" name="language"
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-yellow-400">
+              <option value="es">Español</option>
+              <option value="en">English</option>
+              <option value="fr">Français</option>
+              <option value="nl">Nederlands</option>
+            </select>
+          </div>
+          <div>
+            <label for="district" class="block text-left font-semibold mb-2">Zona de preferencia</label>
+            <select id="district" name="district"
+              class="w-full px-4 py-3 rounded-lg border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-yellow-400">
+              <option value="eu">Barrio Europeo</option>
+              <option value="ixelles">Ixelles</option>
+              <option value="saint-gilles">Saint-Gilles</option>
+              <option value="uccle">Uccle</option>
+              <option value="centrum">Centro</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="message" class="block text-left font-semibold mb-2">Mensaje</label>
+          <textarea id="message" name="message" rows="4"
+            class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-yellow-400"
+            placeholder="Cuéntanos qué te gustaría encontrar en TableTalks (opcional)"></textarea>
+        </div>
+
+        <!-- Casilla para habilitar el envío -->
+        <div class="flex items-center gap-3">
+          <input type="checkbox" id="confirmSend" class="w-5 h-5 accent-yellow-400 border-gray-300">
+          <label for="confirmSend" class="select-none">Marcar “Enviar” para habilitar el envío del formulario</label>
+        </div>
+
+        <button id="submitBtn" type="submit"
+          class="w-full bg-yellow-400 text-gray-900 py-3 rounded-lg font-bold hover:bg-yellow-300 transition disabled:opacity-50 disabled:cursor-not-allowed"
+          disabled>
+          Enviar
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p class="mb-2">© 2025 TableTalks. Todos los derechos reservados.</p>
+    <p>Contacto: <a href="mailto:mariajesuscuellar2025@gmail.com" class="underline">mariajesuscuellar2025@gmail.com</a></p>
+  </footer>
+
+  <!-- JS mínimo para habilitar el botón Enviar al marcar la casilla -->
+  <script>
+    (function(){
+      const checkbox = document.getElementById('confirmSend');
+      const btn = document.getElementById('submitBtn');
+      if (checkbox && btn) {
+        checkbox.addEventListener('change', () => {
+          btn.disabled = !checkbox.checked;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
